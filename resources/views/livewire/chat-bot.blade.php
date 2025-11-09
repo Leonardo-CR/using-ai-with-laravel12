@@ -19,16 +19,16 @@
             class="w-full border-gray-300 focus:border-blue-500 focus:ring focus:ring-blue-100 rounded-lg p-3"
             placeholder="URL de una imagen (opcional)"> --}}
         
-                <div class="text-right dark:bg-gray-500">
+                <div class="text-right dark:bg-gray-500 dark:text-white">
                     <button 
                         wire:click="sendMessage"
                         wire:loading.attr="disabled"
-                        class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-5 py-2 rounded-lg transition disabled:opacity-50">
+                        class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-5 py-2 rounded-lg transition disabled:opacity-50 dark:text-white">
                         <span wire:loading.remove class="text-black dark:text-white">Enviar</span>
 
                       <span wire:loading class="flex items-center justify-center gap-2 text-black dark:text-white">
-                          <span class="loading-text"></span>
-                          <span class="loading-dots"><span></span><span></span><span></span></span>
+                          <span class="loading-text dark:text-white"></span>
+                          <span class="loading-dots dark:text-white"><span></span><span></span><span></span></span>
                       </span>
 
 
@@ -39,7 +39,7 @@
             <div class="mt-6 bg-white dark:bg-gray-800 borde rounded-2xl p-6 shadow-sm">
                 <div class="flex items-center mb-4">
                     <span class="text-2xl">💬</span>
-                    <strong class="ml-2 text-gray-900 dark:text-gray-100 text-lg">Respuesta de gemma-3-4b</strong>
+                    <strong class="ml-2 text-gray-90 text-lg">Respuesta de gemma-3-4b</strong>
                 </div>
 
                 <!-- Contenido formateado -->
